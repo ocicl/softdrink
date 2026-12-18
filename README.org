@@ -4,6 +4,6 @@ Common Lisp tools to inline or extract CSS into/from HTML.
 
 |---------+-----------------------------------------------|
 | source  | git:https://codeberg.org/shinmera/softdrink.git |
-| commit  | e248a2e                                       |
+| commit  | aa63d8b                                       |
 | systems | softdrink                                     |
 |---------+-----------------------------------------------| 
